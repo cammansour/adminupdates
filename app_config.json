@@ -30,18 +30,23 @@
     ]
   },
   "notice" : {
-    "enabled" : false,
-    "id" : "420928ED-54C0-40EC-92BB-64D9DCFA7F9A",
-    "text" : "",
-    "title" : ""
+    "enabled" : true,
+    "id" : "223B44DE-8629-4ED3-BCA5-9B45704938B5",
+    "text" : "All-school meeting in the theater.",
+    "title" : "Assembly"
   },
   "notices" : [
-
+    {
+      "enabled" : true,
+      "id" : "223B44DE-8629-4ED3-BCA5-9B45704938B5",
+      "text" : "All-school meeting in the theater.",
+      "title" : "Assembly"
+    }
   ],
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:33:16Z",
+  "updatedAt" : "2026-11-30T21:33:58Z",
   "whatsNew" : {
     "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
