@@ -5,23 +5,18 @@
     "rewardsCard" : true
   },
   "notice" : {
-    "enabled" : true,
-    "id" : "D5BF7A52-0D5C-40AD-BE69-97BD1FC14B73",
-    "text" : "Please refer to the email from your glc!",
-    "title" : "Scheduling Error "
+    "enabled" : false,
+    "id" : "97F683CB-6362-445C-8B73-4A41126E7FD6",
+    "text" : "",
+    "title" : ""
   },
   "notices" : [
-    {
-      "enabled" : true,
-      "id" : "D5BF7A52-0D5C-40AD-BE69-97BD1FC14B73",
-      "text" : "Please refer to the email from your glc!",
-      "title" : "Scheduling Error "
-    }
+
   ],
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:09:44Z",
+  "updatedAt" : "2026-11-30T21:09:53Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
