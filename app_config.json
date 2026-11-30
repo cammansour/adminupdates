@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "3EF45A06-1842-46DC-B851-D491455BCD36",
+    "id" : "47EB8A2F-410D-40C0-AD93-B94DFA5672AF",
     "text" : "",
     "title" : ""
   },
@@ -32,14 +32,20 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:22:43Z",
+  "updatedAt" : "2026-11-30T21:27:04Z",
   "whatsNew" : {
-    "body" : "",
+    "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
     "enabled" : true,
-    "id" : "2",
+    "id" : "448DA790-57A4-47F1-8CE8-67FA90122980",
     "pages" : [
-
+      {
+        "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
+        "id" : "0255C71C-FCD7-4F65-A1A1-F56ED001D236",
+        "kicker" : "Check-in",
+        "symbol" : "location",
+        "title" : "Your phone decides. We never see where you are."
+      }
     ],
-    "title" : ""
+    "title" : "Your phone decides. We never see where you are."
   }
 }
