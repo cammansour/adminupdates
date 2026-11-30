@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-30T00:00:00Z",
-  "features": {
-    "assemblyDrop": false,
-    "eventsTab": true,
-    "rewardsCard": true
+  "features" : {
+    "assemblyDrop" : false,
+    "eventsTab" : false,
+    "rewardsCard" : true
   },
-  "notice": {
-    "enabled": false,
-    "title": "",
-    "text": ""
+  "notice" : {
+    "enabled" : false,
+    "text" : "",
+    "title" : ""
   },
-  "whatsNew": {
-    "id": "",
-    "title": "",
-    "body": "",
-    "enabled": false
+  "updatedAt" : "2026-11-30T20:47:04Z",
+  "whatsNew" : {
+    "body" : "",
+    "enabled" : false,
+    "id" : "",
+    "title" : ""
   }
 }
