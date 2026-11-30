@@ -9,10 +9,10 @@
     "text" : "Campus is closed. ",
     "title" : "Snow day!!"
   },
-  "updatedAt" : "2026-11-30T20:53:10Z",
+  "updatedAt" : "2026-11-30T20:53:36Z",
   "whatsNew" : {
     "body" : "",
-    "enabled" : false,
+    "enabled" : true,
     "id" : "",
     "title" : ""
   }
