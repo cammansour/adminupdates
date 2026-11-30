@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "3F1EAE42-6A7D-4D3F-A20E-55E9BEDB0A4F",
+    "id" : "4D46EF70-C640-4FDD-A1F7-9248B08697CF",
     "text" : "",
     "title" : ""
   },
@@ -31,13 +31,7 @@
   ],
   "notifications" : {
     "broadcasts" : [
-      {
-        "body" : "",
-        "category" : "security",
-        "createdAt" : "2026-11-30T22:19:32Z",
-        "id" : "FE4EA0FD-8A92-4FCB-9F63-75C12B5EC9C7",
-        "title" : "Fire drill"
-      }
+
     ],
     "categories" : [
       {
@@ -71,7 +65,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T22:19:32Z",
+  "updatedAt" : "2026-11-30T22:22:02Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
