@@ -30,23 +30,18 @@
     ]
   },
   "notice" : {
-    "enabled" : true,
-    "id" : "1CBEEF20-5A27-4F4A-AE57-76640A3FF2E0",
-    "text" : "Campus is closed today.",
-    "title" : "Snow day"
+    "enabled" : false,
+    "id" : "45A20599-D032-43CD-84A6-0886AB2A7818",
+    "text" : "",
+    "title" : ""
   },
   "notices" : [
-    {
-      "enabled" : true,
-      "id" : "1CBEEF20-5A27-4F4A-AE57-76640A3FF2E0",
-      "text" : "Campus is closed today.",
-      "title" : "Snow day"
-    }
+
   ],
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:32:18Z",
+  "updatedAt" : "2026-11-30T21:32:49Z",
   "whatsNew" : {
     "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
     "enabled" : true,
