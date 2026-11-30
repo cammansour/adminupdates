@@ -1,6 +1,6 @@
 {
   "features" : {
-    "assemblyDrop" : false,
+    "assemblyDrop" : true,
     "eventsTab" : true,
     "rewardsCard" : false
   },
@@ -9,10 +9,10 @@
     "text" : "Campus is closed. ",
     "title" : "Snow day!!"
   },
-  "updatedAt" : "2026-11-30T20:54:07Z",
+  "updatedAt" : "2026-11-30T20:55:10Z",
   "whatsNew" : {
     "body" : "",
-    "enabled" : false,
+    "enabled" : true,
     "id" : "2",
     "title" : ""
   }
