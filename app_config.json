@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "D72259DF-CF4D-431C-86DA-1276DDB4CB14",
+    "id" : "A0291264-C4DF-41A7-B383-F070F83A10AE",
     "text" : "",
     "title" : ""
   },
@@ -32,11 +32,11 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:27:41Z",
+  "updatedAt" : "2026-11-30T21:27:54Z",
   "whatsNew" : {
     "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
     "enabled" : true,
-    "id" : "1A3CAE54-E48C-4336-8AED-ADB42995C281",
+    "id" : "BB90ECF7-890F-46DA-B821-C908A0531C24",
     "pages" : [
       {
         "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
