@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "D9303E67-338F-41A3-B838-B870252F8287",
+    "id" : "4BD9060B-167A-42A1-B3EC-95B02F9F417F",
     "text" : "",
     "title" : ""
   },
@@ -31,7 +31,13 @@
   ],
   "notifications" : {
     "broadcasts" : [
-
+      {
+        "body" : "",
+        "category" : "school",
+        "createdAt" : "2026-11-30T22:00:05Z",
+        "id" : "81DDDE7E-DD8E-48A3-BBDF-6F641A0FF1EC",
+        "title" : "Test"
+      }
     ],
     "enabled" : true,
     "eventReminders" : true,
@@ -43,7 +49,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T22:00:00Z",
+  "updatedAt" : "2026-11-30T22:00:09Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
