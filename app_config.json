@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-11-30T00:00:00Z",
+  "features": {
+    "assemblyDrop": false,
+    "eventsTab": true,
+    "rewardsCard": true
+  },
+  "notice": {
+    "enabled": false,
+    "title": "",
+    "text": ""
+  },
+  "whatsNew": {
+    "id": "",
+    "title": "",
+    "body": "",
+    "enabled": false
+  }
+}
