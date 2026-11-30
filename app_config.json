@@ -2,14 +2,14 @@
   "features" : {
     "assemblyDrop" : false,
     "eventsTab" : false,
-    "rewardsCard" : true
+    "rewardsCard" : false
   },
   "notice" : {
     "enabled" : false,
     "text" : "",
     "title" : ""
   },
-  "updatedAt" : "2026-11-30T20:49:37Z",
+  "updatedAt" : "2026-11-30T20:49:58Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
