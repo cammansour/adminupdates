@@ -21,18 +21,23 @@
     ]
   },
   "notice" : {
-    "enabled" : false,
-    "id" : "0FD8F03C-61C4-441D-8243-ADA9D5FF6543",
-    "text" : "",
-    "title" : ""
+    "enabled" : true,
+    "id" : "B360A72A-4F57-4ABC-9C0F-0CD98CAF81C5",
+    "text" : "All-school meeting in the theater.",
+    "title" : "Assembly"
   },
   "notices" : [
-
+    {
+      "enabled" : true,
+      "id" : "B360A72A-4F57-4ABC-9C0F-0CD98CAF81C5",
+      "text" : "All-school meeting in the theater.",
+      "title" : "Assembly"
+    }
   ],
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:21:20Z",
+  "updatedAt" : "2026-11-30T21:21:23Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
