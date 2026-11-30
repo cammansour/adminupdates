@@ -5,11 +5,11 @@
     "rewardsCard" : false
   },
   "notice" : {
-    "enabled" : false,
-    "text" : "",
-    "title" : ""
+    "enabled" : true,
+    "text" : "Campus is closed. ",
+    "title" : "Snow day!!"
   },
-  "updatedAt" : "2026-11-30T20:51:39Z",
+  "updatedAt" : "2026-11-30T20:52:05Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
