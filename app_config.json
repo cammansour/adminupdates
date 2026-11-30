@@ -17,12 +17,12 @@
   },
   "look" : {
     "hiddenThemeIds" : [
-      "00000000-0000-0000-0000-0000000000F3"
+
     ]
   },
   "notice" : {
     "enabled" : false,
-    "id" : "D0D81A2E-9BE4-4491-85AA-11A1535103F5",
+    "id" : "812BAE61-9E1C-40A0-A519-62752ACF6145",
     "text" : "",
     "title" : ""
   },
@@ -32,7 +32,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:21:44Z",
+  "updatedAt" : "2026-11-30T21:22:02Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
