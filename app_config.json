@@ -2,14 +2,14 @@
   "features" : {
     "assemblyDrop" : true,
     "eventsTab" : true,
-    "rewardsCard" : false
+    "rewardsCard" : true
   },
   "notice" : {
     "enabled" : false,
     "text" : "Campus is closed. ",
     "title" : "Snow day!!"
   },
-  "updatedAt" : "2026-11-30T20:55:10Z",
+  "updatedAt" : "2026-11-30T20:55:22Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
