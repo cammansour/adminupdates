@@ -1,26 +1,49 @@
 {
+  "calendar" : {
+    "bells" : [
+
+    ],
+    "daysOff" : [
+
+    ]
+  },
   "features" : {
+    "allowCustomThemes" : true,
     "assemblyDrop" : false,
     "eventsTab" : true,
+    "noticesEnabled" : true,
     "rewardsCard" : true
   },
+  "look" : {
+    "hiddenThemeIds" : [
+
+    ]
+  },
   "notice" : {
-    "enabled" : false,
-    "id" : "97F683CB-6362-445C-8B73-4A41126E7FD6",
-    "text" : "",
-    "title" : ""
+    "enabled" : true,
+    "id" : "00A68EDE-096D-46C3-A4A8-8B6EE34CB7F3",
+    "text" : "Campus is closed tomorrow.",
+    "title" : "Snow day"
   },
   "notices" : [
-
+    {
+      "enabled" : true,
+      "id" : "00A68EDE-096D-46C3-A4A8-8B6EE34CB7F3",
+      "text" : "Campus is closed tomorrow.",
+      "title" : "Snow day"
+    }
   ],
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:09:53Z",
+  "updatedAt" : "2026-11-30T21:19:31Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
     "id" : "2",
+    "pages" : [
+
+    ],
     "title" : ""
   }
 }
