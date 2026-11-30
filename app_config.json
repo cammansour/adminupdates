@@ -12,7 +12,7 @@
     "assemblyDrop" : false,
     "checkIn" : true,
     "eventsTab" : true,
-    "noticesEnabled" : true,
+    "noticesEnabled" : false,
     "rewardsCard" : true
   },
   "look" : {
@@ -21,26 +21,26 @@
     ]
   },
   "notice" : {
-    "enabled" : true,
+    "enabled" : false,
     "id" : "A8D8E5E7-BF34-4107-A058-A939F3AFFD8B",
     "text" : "All-school meeting in the theater.",
     "title" : "Assembly"
   },
   "notices" : [
     {
-      "enabled" : true,
+      "enabled" : false,
       "id" : "A8D8E5E7-BF34-4107-A058-A939F3AFFD8B",
       "text" : "All-school meeting in the theater.",
       "title" : "Assembly"
     },
     {
-      "enabled" : true,
+      "enabled" : false,
       "id" : "30A7FF50-346E-4910-B3D1-59461B888B4F",
       "text" : "School ends at 12:30 today.",
       "title" : "Early dismissal"
     },
     {
-      "enabled" : true,
+      "enabled" : false,
       "id" : "00A68EDE-096D-46C3-A4A8-8B6EE34CB7F3",
       "text" : "Campus is closed tomorrow.",
       "title" : "Snow day"
@@ -49,7 +49,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:21:09Z",
+  "updatedAt" : "2026-11-30T21:21:13Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
