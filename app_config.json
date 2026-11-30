@@ -11,7 +11,7 @@
     "allowCustomThemes" : true,
     "assemblyDrop" : false,
     "checkIn" : true,
-    "eventsTab" : true,
+    "eventsTab" : false,
     "noticesEnabled" : false,
     "rewardsCard" : true
   },
@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "6A8F4BD5-24AD-4632-A6A4-A5E7AD9D8158",
+    "id" : "D92CBB72-BC9B-4CCA-8A43-74EB1AA8AE28",
     "text" : "",
     "title" : ""
   },
@@ -32,7 +32,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:45:37Z",
+  "updatedAt" : "2026-11-30T21:46:28Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
