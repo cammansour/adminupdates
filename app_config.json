@@ -31,7 +31,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "45A20599-D032-43CD-84A6-0886AB2A7818",
+    "id" : "420928ED-54C0-40EC-92BB-64D9DCFA7F9A",
     "text" : "",
     "title" : ""
   },
@@ -41,20 +41,34 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:32:49Z",
+  "updatedAt" : "2026-11-30T21:33:16Z",
   "whatsNew" : {
-    "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
+    "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
-    "id" : "EC6B60DE-1ED6-4425-ADBC-8240AB6FDD91",
+    "id" : "2FCEA4CC-1042-4B38-A1C5-7A95959A9684",
     "pages" : [
       {
+        "body" : "Check in at school events. EP Coins live on your card.",
+        "id" : "D5F1690D-B2AC-4720-9EAF-A6198F884DA0",
+        "kicker" : "Eagle Rewards",
+        "symbol" : "creditcard",
+        "title" : "Points for showing up."
+      },
+      {
         "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
-        "id" : "0255C71C-FCD7-4F65-A1A1-F56ED001D236",
+        "id" : "5D2210ED-2F02-4647-9541-9E17ADF3AA5F",
         "kicker" : "Check-in",
         "symbol" : "location",
         "title" : "Your phone decides. We never see where you are."
+      },
+      {
+        "body" : "If campus closes or the day changes, a short notice appears. Close it. Open it again from the red mark.",
+        "id" : "958E0C3F-17FC-4F2C-8C9D-747E3EAE0B62",
+        "kicker" : "School notices",
+        "symbol" : "exclamationmark.bubble",
+        "title" : "Snow days, right on the schedule."
       }
     ],
-    "title" : "Your phone decides. We never see where you are."
+    "title" : "Points for showing up."
   }
 }
