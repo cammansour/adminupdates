@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "B81FB5D4-4461-4D51-8B10-5868DA26EFCC",
+    "id" : "2C5B10EA-297B-41C1-B52C-46F6E9929EB8",
     "text" : "",
     "title" : ""
   },
@@ -59,13 +59,13 @@
     "eventReminders" : true,
     "minutesBefore" : 30,
     "required" : [
-
+      "security"
     ]
   },
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T22:11:39Z",
+  "updatedAt" : "2026-11-30T22:12:27Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
