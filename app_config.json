@@ -22,17 +22,11 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "A8D8E5E7-BF34-4107-A058-A939F3AFFD8B",
-    "text" : "All-school meeting in the theater.",
-    "title" : "Assembly"
+    "id" : "30A7FF50-346E-4910-B3D1-59461B888B4F",
+    "text" : "School ends at 12:30 today.",
+    "title" : "Early dismissal"
   },
   "notices" : [
-    {
-      "enabled" : false,
-      "id" : "A8D8E5E7-BF34-4107-A058-A939F3AFFD8B",
-      "text" : "All-school meeting in the theater.",
-      "title" : "Assembly"
-    },
     {
       "enabled" : false,
       "id" : "30A7FF50-346E-4910-B3D1-59461B888B4F",
@@ -49,7 +43,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T21:21:13Z",
+  "updatedAt" : "2026-11-30T21:21:16Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : true,
