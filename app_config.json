@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "2459A871-A14F-4BE4-8FDF-F0593156C575",
+    "id" : "A9F8F0C3-32FE-4DCE-9CDF-6C0901F4ADA4",
     "text" : "",
     "title" : ""
   },
@@ -31,20 +31,7 @@
   ],
   "notifications" : {
     "broadcasts" : [
-      {
-        "body" : "fire drill!",
-        "category" : "school",
-        "createdAt" : "2026-11-30T22:09:37Z",
-        "id" : "738A97D8-8C09-4A89-B1EB-F48A3E63DD55",
-        "title" : "SECURITY"
-      },
-      {
-        "body" : "",
-        "category" : "school",
-        "createdAt" : "2026-11-30T22:08:28Z",
-        "id" : "A2902A4C-EA85-4A0F-9549-2FCE633965E3",
-        "title" : "Security Alert"
-      }
+
     ],
     "categories" : [
       {
@@ -72,13 +59,13 @@
     "eventReminders" : true,
     "minutesBefore" : 30,
     "required" : [
-      "security"
+
     ]
   },
   "themes" : [
 
   ],
-  "updatedAt" : "2026-11-30T22:09:39Z",
+  "updatedAt" : "2026-11-30T22:10:26Z",
   "whatsNew" : {
     "body" : "",
     "enabled" : false,
