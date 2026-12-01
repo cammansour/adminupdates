@@ -11,7 +11,7 @@
     "allowCustomThemes" : true,
     "assemblyDrop" : false,
     "checkIn" : true,
-    "eventsTab" : true,
+    "eventsTab" : false,
     "noticesEnabled" : true,
     "rewardsCard" : true
   },
@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "7DB63284-5415-4A4A-A512-1E6BA1A56A87",
+    "id" : "33372E52-7FE5-4D27-8C1A-AAC343564E9A",
     "text" : "",
     "title" : ""
   },
@@ -92,7 +92,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-12-01T16:22:52Z",
+  "updatedAt" : "2026-12-01T16:23:12Z",
   "whatsNew" : {
     "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
