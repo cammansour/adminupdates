@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "C645D6DF-BCBA-49C5-B1C9-C2540565A26C",
+    "id" : "BBF68D6E-D830-44D6-916C-1E427B774A7F",
     "text" : "",
     "title" : ""
   },
@@ -31,6 +31,13 @@
   ],
   "notifications" : {
     "broadcasts" : [
+      {
+        "body" : "",
+        "category" : "school",
+        "createdAt" : "2026-12-01T17:42:46Z",
+        "id" : "AB47F598-5534-49FE-B949-4CEC582302E1",
+        "title" : "Skib Hyatt"
+      },
       {
         "body" : "",
         "category" : "school",
@@ -92,7 +99,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-12-01T16:23:30Z",
+  "updatedAt" : "2026-12-01T17:42:48Z",
   "whatsNew" : {
     "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
