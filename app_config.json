@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "CD176211-19F4-46C8-9D63-4267C3546550",
+    "id" : "7DB63284-5415-4A4A-A512-1E6BA1A56A87",
     "text" : "",
     "title" : ""
   },
@@ -31,6 +31,13 @@
   ],
   "notifications" : {
     "broadcasts" : [
+      {
+        "body" : "",
+        "category" : "school",
+        "createdAt" : "2026-12-01T16:22:49Z",
+        "id" : "DD9B31EE-6FB2-4FC2-9DB7-6BEBE96AEE0E",
+        "title" : "Poop"
+      },
       {
         "body" : "Please see the updated schedule",
         "category" : "school",
@@ -85,7 +92,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-12-01T06:57:14Z",
+  "updatedAt" : "2026-12-01T16:22:52Z",
   "whatsNew" : {
     "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
