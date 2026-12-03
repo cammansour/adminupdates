@@ -15,19 +15,12 @@
     "hiddenThemeIds": []
   },
   "notice": {
-    "enabled": true,
-    "id": "016be8c7-ff79-430d-a47d-db7793fe264a",
-    "text": "Campus is closed today.",
-    "title": "Snow day"
+    "enabled": false,
+    "id": "",
+    "text": "",
+    "title": ""
   },
-  "notices": [
-    {
-      "enabled": true,
-      "id": "016be8c7-ff79-430d-a47d-db7793fe264a",
-      "text": "Campus is closed today.",
-      "title": "Snow day"
-    }
-  ],
+  "notices": [],
   "notifications": {
     "broadcasts": [
       {
@@ -68,7 +61,7 @@
     ]
   },
   "themes": [],
-  "updatedAt": "2026-12-03T22:24:16Z",
+  "updatedAt": "2026-12-03T22:24:30Z",
   "whatsNew": {
     "body": "Check in at school events. EP Coins live on your card.",
     "enabled": true,
