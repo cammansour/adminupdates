@@ -1,104 +1,101 @@
 {
-  "calendar" : {
-    "bells" : [
-
-    ],
-    "daysOff" : [
-
-    ]
+  "calendar": {
+    "bells": [],
+    "daysOff": []
   },
-  "features" : {
-    "allowCustomThemes" : true,
-    "assemblyDrop" : false,
-    "checkIn" : true,
-    "eventsTab" : true,
-    "noticesEnabled" : true,
-    "rewardsCard" : true
+  "features": {
+    "allowCustomThemes": true,
+    "assemblyDrop": false,
+    "checkIn": true,
+    "eventsTab": true,
+    "noticesEnabled": true,
+    "rewardsCard": true
   },
-  "look" : {
-    "hiddenThemeIds" : [
-
-    ]
+  "look": {
+    "hiddenThemeIds": []
   },
-  "notice" : {
-    "enabled" : false,
-    "id" : "CC996191-7817-4544-A7F8-CB5657B7A575",
-    "text" : "",
-    "title" : ""
+  "notice": {
+    "enabled": true,
+    "id": "016be8c7-ff79-430d-a47d-db7793fe264a",
+    "text": "Campus is closed today.",
+    "title": "Snow day"
   },
-  "notices" : [
-
+  "notices": [
+    {
+      "enabled": true,
+      "id": "016be8c7-ff79-430d-a47d-db7793fe264a",
+      "text": "Campus is closed today.",
+      "title": "Snow day"
+    }
   ],
-  "notifications" : {
-    "broadcasts" : [
+  "notifications": {
+    "broadcasts": [
       {
-        "body" : "Yay",
-        "category" : "school",
-        "createdAt" : "2026-12-03T19:48:49Z",
-        "id" : "6AF2F06E-13B9-45FA-B171-A5EABC6AB548",
-        "title" : "I love Leah"
+        "body": "Yay",
+        "category": "school",
+        "createdAt": "2026-12-03T19:48:49Z",
+        "id": "6AF2F06E-13B9-45FA-B171-A5EABC6AB548",
+        "title": "I love Leah"
       }
     ],
-    "categories" : [
+    "categories": [
       {
-        "id" : "security",
-        "subtitle" : "Campus safety alerts.",
-        "title" : "Security"
+        "id": "security",
+        "subtitle": "Campus safety alerts.",
+        "title": "Security"
       },
       {
-        "id" : "events",
-        "subtitle" : "Before a school event starts.",
-        "title" : "Events"
+        "id": "events",
+        "subtitle": "Before a school event starts.",
+        "title": "Events"
       },
       {
-        "id" : "notices",
-        "subtitle" : "Snow days and school notices.",
-        "title" : "School notices"
+        "id": "notices",
+        "subtitle": "Snow days and school notices.",
+        "title": "School notices"
       },
       {
-        "id" : "school",
-        "subtitle" : "Messages from school.",
-        "title" : "School messages"
+        "id": "school",
+        "subtitle": "Messages from school.",
+        "title": "School messages"
       }
     ],
-    "enabled" : true,
-    "eventReminders" : true,
-    "minutesBefore" : 30,
-    "required" : [
+    "enabled": true,
+    "eventReminders": true,
+    "minutesBefore": 30,
+    "required": [
       "security"
     ]
   },
-  "themes" : [
-
-  ],
-  "updatedAt" : "2026-12-03T19:48:51Z",
-  "whatsNew" : {
-    "body" : "Check in at school events. EP Coins live on your card.",
-    "enabled" : true,
-    "id" : "CE544C52-2970-4F84-B37F-EB0C8B39D7FD",
-    "pages" : [
+  "themes": [],
+  "updatedAt": "2026-12-03T22:24:16Z",
+  "whatsNew": {
+    "body": "Check in at school events. EP Coins live on your card.",
+    "enabled": true,
+    "id": "CE544C52-2970-4F84-B37F-EB0C8B39D7FD",
+    "pages": [
       {
-        "body" : "Check in at school events. EP Coins live on your card.",
-        "id" : "1FCEC36A-60C2-4D44-9124-7309A5510FF4",
-        "kicker" : "Eagle Rewards",
-        "symbol" : "creditcard",
-        "title" : "Points for showing up."
+        "body": "Check in at school events. EP Coins live on your card.",
+        "id": "1FCEC36A-60C2-4D44-9124-7309A5510FF4",
+        "kicker": "Eagle Rewards",
+        "symbol": "creditcard",
+        "title": "Points for showing up."
       },
       {
-        "body" : "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
-        "id" : "765051AB-2A09-4EE0-88B2-4395C9C83646",
-        "kicker" : "Check-in",
-        "symbol" : "location",
-        "title" : "Your phone decides. We never see where you are."
+        "body": "Location stays on this phone. It only sends yes or no. NFC is for signs in the building.",
+        "id": "765051AB-2A09-4EE0-88B2-4395C9C83646",
+        "kicker": "Check-in",
+        "symbol": "location",
+        "title": "Your phone decides. We never see where you are."
       },
       {
-        "body" : "If campus closes or the day changes, a short notice appears. Close it. Open it again from the red mark.",
-        "id" : "94407699-C1D8-4CF2-AC3F-DD6396D533D4",
-        "kicker" : "School notices",
-        "symbol" : "exclamationmark.bubble",
-        "title" : "Snow days, right on the schedule."
+        "body": "If campus closes or the day changes, a short notice appears. Close it. Open it again from the red mark.",
+        "id": "94407699-C1D8-4CF2-AC3F-DD6396D533D4",
+        "kicker": "School notices",
+        "symbol": "exclamationmark.bubble",
+        "title": "Snow days, right on the schedule."
       }
     ],
-    "title" : "Points for showing up."
+    "title": "Points for showing up."
   }
 }
