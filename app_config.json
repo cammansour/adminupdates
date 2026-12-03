@@ -22,7 +22,7 @@
   },
   "notice" : {
     "enabled" : false,
-    "id" : "321D5253-5D50-46BB-9841-5D15FD5DA68E",
+    "id" : "CC996191-7817-4544-A7F8-CB5657B7A575",
     "text" : "",
     "title" : ""
   },
@@ -31,7 +31,13 @@
   ],
   "notifications" : {
     "broadcasts" : [
-
+      {
+        "body" : "Yay",
+        "category" : "school",
+        "createdAt" : "2026-12-03T19:48:49Z",
+        "id" : "6AF2F06E-13B9-45FA-B171-A5EABC6AB548",
+        "title" : "I love Leah"
+      }
     ],
     "categories" : [
       {
@@ -65,7 +71,7 @@
   "themes" : [
 
   ],
-  "updatedAt" : "2026-12-03T16:03:46Z",
+  "updatedAt" : "2026-12-03T19:48:51Z",
   "whatsNew" : {
     "body" : "Check in at school events. EP Coins live on your card.",
     "enabled" : true,
