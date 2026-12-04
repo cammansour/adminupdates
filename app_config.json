@@ -24,6 +24,13 @@
   "notifications": {
     "broadcasts": [
       {
+        "body": "bldg 5",
+        "category": "outreach",
+        "createdAt": "2026-12-04T00:19:20.000Z",
+        "id": "85be4ff3-3832-4ac7-94d8-a103639833e4",
+        "title": "HI"
+      },
+      {
         "body": "Come to bldg 5",
         "category": "outreach",
         "createdAt": "2026-12-04T00:18:15.000Z",
@@ -86,7 +93,7 @@
     "required": []
   },
   "themes": [],
-  "updatedAt": "2026-12-04T00:18:16Z",
+  "updatedAt": "2026-12-04T00:19:20Z",
   "whatsNew": {
     "body": "Check in at school events. EP Coins live on your card.",
     "enabled": true,
