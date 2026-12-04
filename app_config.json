@@ -24,6 +24,13 @@
   "notifications": {
     "broadcasts": [
       {
+        "body": "Come to bldg 5",
+        "category": "outreach",
+        "createdAt": "2026-12-04T00:18:15.000Z",
+        "id": "bdb57bbd-fa81-43ad-95f7-0c67616f4b8d",
+        "title": "Hot Cocoa"
+      },
+      {
         "body": "Yay",
         "category": "school",
         "createdAt": "2026-12-03T19:48:49Z",
@@ -79,7 +86,7 @@
     "required": []
   },
   "themes": [],
-  "updatedAt": "2026-12-04T00:17:03Z",
+  "updatedAt": "2026-12-04T00:18:16Z",
   "whatsNew": {
     "body": "Check in at school events. EP Coins live on your card.",
     "enabled": true,
